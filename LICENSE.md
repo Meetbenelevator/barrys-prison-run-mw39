@@ -1,4 +1,4 @@
-#  
+#  anime card collection rare Scripts is the best anime card collection Script, featuring esp and custom skins. Safe and powerful for all your needs.
 
 
 
